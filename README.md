@@ -47,13 +47,13 @@ Release **`1.0.3`** (`versionCode 48`) is a major leap from `1.0.2`, transformin
 
 | Feature | What it delivers |
 | :--- | :--- |
-| 🖤 **Liquid Obsidian UI** | Sleek glassmorphism overlay with pulsing Live Stage status dot, touch-friendly controls, haptic feedback, and instant Persian/English switching. |
-| ⚡ **Vibe Studio (`آثار من`)** | 6 one-tap Quick-Create Bento presets (3D Anatomy Teardown, Editorial SVG Diagram, Kinetic Motion Canvas, Interactive Scroll-World, Apple-style UI Polish, Persian Paper-Morph) plus a persistent **My Creations** library. |
-| 🎭 **Live Interactive Artifacts** | Interactive HTML, SVG, Canvas, WebGL/3D, audio, physics, and chart creations run **inline inside chat** or fullscreen via local `LiveStageServer` with **11 bundled offline libraries** (`Three.js`, `Rough.js`, `Matter.js`, `ECharts`, `Mermaid`, `KaTeX`, `Tone.js`, `PolBridge`, `Paper-Morph`). |
-| 🧪 **Live WebView QA (`artifact_verify`)** | Headless Android WebView verifier automatically tests generated artifacts for JS runtime errors, blank canvases, or layout glitches before showing them. |
-| 🔌 **On-Device MCP Tools (`POL-AGENT-V12`)** | Local RPC tools (`skill_search`, `skill_load`, `skill_load_bundle`, `artifact_publish`, `artifact_verify`, `browser_open`, `browser_snapshot`, `browser_eval`) ready out of the box. |
-| 🛡️ **Zero-Dropout Retry (`PolGoogleRetry`)** | Automatic bounded backoff retry layer to survive transient upstream disconnects during long agent workflows. |
-| 🔀 **Dual Split-Tunnel** | Route Antigravity, Custom OpenAI-compatible APIs, and the in-app browser independently via Direct or Cloudflare Worker Bridge. |
+| 🌐 **Live Web Browser Agent** | Open a live interactive browser directly inside chat so the agent can view, click, scroll, snapshot, and run JS on web pages in real time (with anti-403/404 split-tunnel routing). |
+| 🔌 **Multi-Provider Custom API Hub (8 Providers)** | Native support for **OpenAI**, **Anthropic Native (+ Prompt Cache)**, **Google Gemini API**, **OpenRouter**, **DeepSeek**, **Codex / Astara / Fable Relay**, **Ollama / vLLM / LM Studio** (local/LAN), and **Custom Endpoints** — with multiple profiles and per-provider Direct or Cloudflare routing. |
+| 🧩 **MCP Server Manager (26 Native Tools + Polyfork 3D)** | Live web search, 30-day research, YouTube, Hugging Face, **Polyfork 3D** generation, custom MCP servers, live logs, MCP Doctor auto-repair, and `mcp_config.json` editor. |
+| 🎭 **Live Stage, My Creations & Vibe Studio** | Run interactive HTML, 3D WebGL, games, diagrams, charts & audio **inline inside chat** or fullscreen using **11 bundled offline libraries** (`Three.js`, `Rough.js`, `Matter.js`, `ECharts`, `Mermaid`, `KaTeX`, `Tone.js`, `Paper-Morph`) + 6 one-tap **Vibe Studio** presets + generated-file archive (PDF, PPTX, web) + headless WebView QA (`artifact_verify`). |
+| 👁️ **Auto Watchers (`دیدبان‌ها`)** | Periodic background web-page watchers (e.g., check a product price every 30 minutes and notify when a condition is met). |
+| 🔀 **Smart Dual Split-Tunnel + Zero-Dropout Retry** | Automatic local-direct / global-Cloudflare routing plus `PolGoogleRetry` bounded exponential backoff to survive transient disconnects. |
+| 🖤 **Liquid Obsidian OLED UI** | Sleek glassmorphism overlay with Micro-Haptic feedback, pulsing Live Stage badge, and instant Persian/English toggle. |
 
 ---
 

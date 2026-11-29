@@ -4,69 +4,73 @@
 
 # 🌌 Pol Cloudflare Bridge
 
-### Antigravity, offline models and a cloud bridge — together on Android
+### Antigravity Studio, 1,404 Offline Skills, Live Interactive Artifacts & Cloudflare Bridge — on Android
 
-**One dashboard · Multiple AI paths · Your choice**
+**One dashboard · Full Agent Studio · Offline Skills Vault · Your choice of route**
 
 <br/>
 
-<a href="https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.2/Pol-Cloudflare-Bridge-1.0.2.apk"><img src="https://img.shields.io/badge/⬇_DOWNLOAD_APK-1.0.2-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="Download 1.0.2 APK" /></a>
+<a href="https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk"><img src="https://img.shields.io/badge/⬇_DOWNLOAD_APK-1.0.3-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="Download 1.0.3 APK" /></a>
 <a href="./README_FA.md"><img src="https://img.shields.io/badge/راهنمای_فارسی-Persian_Docs-06B6D4?style=for-the-badge" alt="Persian documentation" /></a>
 <a href="https://github.com/imgutss/pol-cloudflare-bridge/stargazers"><img src="https://img.shields.io/badge/⭐_STAR-SUPPORT_PROJECT-F59E0B?style=for-the-badge" alt="Star this repository" /></a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Android-8%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8+" />
-<img src="https://img.shields.io/badge/Antigravity-Mobile%20Experience-A78BFA?style=flat-square" alt="Antigravity mobile experience" />
-<img src="https://img.shields.io/badge/Offline-ARM64%20%7C%20CPU-22D3EE?style=flat-square" alt="Offline ARM64 CPU" />
-<img src="https://img.shields.io/badge/Bridge-Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+<img src="https://img.shields.io/badge/Android-8%2B_(API_26–35)-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 8+" />
+<img src="https://img.shields.io/badge/Offline_Skills-1,404_Skills_%7C_48_Packs-A78BFA?style=flat-square" alt="1,404 Offline Skills" />
+<img src="https://img.shields.io/badge/Live_Stage-11_Offline_Libs-22D3EE?style=flat-square" alt="11 Offline Libraries" />
+<img src="https://img.shields.io/badge/Bridge-Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
 
 <br/>
 
-[🚀 Quick start](#quick-start) · [🪐 Antigravity](#antigravity) · [🌳 Architecture](#architecture) · [🧠 Offline](#offline) · [📦 Download](#download)
+[🚀 Quick start](#quick-start) · [✨ What's new in 1.0.3](#pol-studio) · [📚 1,404 Offline Skills](#skills-vault) · [🌳 Architecture](#architecture) · [🧠 Offline AI](#offline) · [📦 Download](#download)
 
 </div>
 
 ---
 
-## ✨ Four experiences, one dashboard
+## ✨ Five experiences, one dashboard
 
-| 🪐 Antigravity | 🌐 Gemini & Muse | 🧠 Offline | ☁️ Cloudflare bridge |
-| :---: | :---: | :---: | :---: |
-| On-device environment & engine | In-app service browser | Text models on CPU | Configurable connection |
-| Choose a model and chat | Gemini keyboard handling | Progressive output & Markdown | No separate server required |
+| 🪐 Antigravity Studio | 🎨 Live Stage & Vibe Studio | 📚 1,404 Offline Skills | 🧠 Offline AI | ☁️ Cloudflare Bridge |
+| :---: | :---: | :---: | :---: | :---: |
+| On-device agent engine + MCP tools | Interactive HTML/3D/SVG cards + QA | 48 packs · 49 GitHub repos · 8,680 refs | ARM64 CPU GGUF chat | Dual Split-Tunnel + custom Worker |
 
-> **Pol is an independent client, not an official Google or Cloudflare product.** Service access and capabilities depend on your account, model, permissions and service conditions.
+> **Pol is an independent client, not an official Google or Cloudflare product.** Service access and capabilities depend on your account, model, permissions and network conditions.
 
 ---
 
-<a id="antigravity"></a>
+<a id="pol-studio"></a>
 
-## 🪐 Antigravity — the centerpiece
+## ✨ Pol Studio — What's new in 1.0.3
 
-Antigravity is more than a dashboard shortcut. Pol opens an **on-device environment and engine** where you can sign in if needed, select an available model and continue a conversation. The app's browser and offline chat remain separate paths.
+Release **`1.0.3`** (`versionCode 48`) is a major leap from `1.0.2`, transforming Antigravity into a self-contained mobile creative & engineering studio:
 
-| 🎛️ Model control | 🔌 Custom API model |
+| Feature | What it delivers |
 | :--- | :--- |
-| Sign in with Google when required | Manually enter **URL, model name and API key** |
-| Choose a model next to the chat box | OpenAI-compatible custom API path |
-| Persian / English interface option | Uses the configured bridge for the custom path |
-| Available tools depend on the account and service | Start a new conversation after changing settings |
+| 🖤 **Liquid Obsidian UI** | Sleek glassmorphism overlay with pulsing Live Stage status dot, touch-friendly controls, haptic feedback, and instant Persian/English switching. |
+| ⚡ **Vibe Studio (`آثار من`)** | 6 one-tap Quick-Create Bento presets (3D Anatomy Teardown, Editorial SVG Diagram, Kinetic Motion Canvas, Interactive Scroll-World, Apple-style UI Polish, Persian Paper-Morph) plus a persistent **My Creations** library. |
+| 🎭 **Live Interactive Artifacts** | Interactive HTML, SVG, Canvas, WebGL/3D, audio, physics, and chart creations run **inline inside chat** or fullscreen via local `LiveStageServer` with **11 bundled offline libraries** (`Three.js`, `Rough.js`, `Matter.js`, `ECharts`, `Mermaid`, `KaTeX`, `Tone.js`, `PolBridge`, `Paper-Morph`). |
+| 🧪 **Live WebView QA (`artifact_verify`)** | Headless Android WebView verifier automatically tests generated artifacts for JS runtime errors, blank canvases, or layout glitches before showing them. |
+| 🔌 **On-Device MCP Tools (`POL-AGENT-V12`)** | Local RPC tools (`skill_search`, `skill_load`, `skill_load_bundle`, `artifact_publish`, `artifact_verify`, `browser_open`, `browser_snapshot`, `browser_eval`) ready out of the box. |
+| 🛡️ **Zero-Dropout Retry (`PolGoogleRetry`)** | Automatic bounded backoff retry layer to survive transient upstream disconnects during long agent workflows. |
+| 🔀 **Dual Split-Tunnel** | Route Antigravity, Custom OpenAI-compatible APIs, and the in-app browser independently via Direct or Cloudflare Worker Bridge. |
 
-> **Release 1.0.2 security notice:** This APK contains a bridge access credential that can be extracted. Treat the bridge credential as exposed; the bridge operator can see API keys and prompts. Use only a low-risk key and avoid confidential data.
->
-> Compatibility is not universal: image-only Qwen models are not supported as chat models; Fable may still report insufficient quota. Artifact downloads are experimental, with a 32 MiB limit for the supported blob/data path. The APK internal version name remains `1.0.1` (version code 38).
+---
 
-**Important:** custom API integration is experimental and configured for one text model; it does not imply support for every provider or model. Tool calls, images and audio are not guaranteed across APIs. Approve file and terminal permissions only when you trust the request. Login and some native paths may use different network behavior.
+<a id="skills-vault"></a>
 
-<details>
-<summary><b>🚀 Open Antigravity in three steps</b></summary>
+## 📚 1,404 Offline Skills Vault (`48` Packs · `8,680` Reference Files)
 
-1. On the dashboard, select **Antigravity** and tap Open.
-2. On first launch, wait for the engine files to initialize and sign in to Google if requested.
-3. Pick a model available to your account next to the message box. For a custom API, enter the URL, model name and key, then start a new conversation.
+Bundled completely offline inside the APK (`skills-bundle.zip`, `10,084` CRC-verified entries) — unabridged `SKILL.md` guides and real reference kits from **49 open-source GitHub repositories**:
 
-</details>
+| Domain | Highlights & Featured Packs |
+| :--- | :--- |
+| 🎨 **Design, Motion & Frontend** | `taste-skill`, `impeccable` (24 UI audit/polish commands), `emilkowalski/skills` (spring physics & design engineering), `podo/design-agent-skills` (171), `mengto` (228), `MiniMax-AI/skills` (23), `remotion-dev/skills`, `awesome-motion-design-agent-skills`, `manim-skill` |
+| 🧊 **3D, Teardowns & Diagrams** | `wheresryan22/anatomy` (isometric SVG + WebGL shader teardown with `kit/gl.mjs`), `cathrynlavery/diagram-design` (45+ editorial HTML+SVG diagrams), `oso95/scroll-world`, `gamedev` (80 skills) |
+| ⚙️ **Agentic Engineering & Security** | `obra/superpowers` (brainstorming, TDD, debugging, execution), `vercel-labs/agent-skills`, `Agent-Skills-for-Context-Engineering`, `pocock`, `addyosmani`, `bughunter` (85 APK/security skills), `huggingface` |
+| 🧬 **Science, Marketing & Knowledge Work** | `anthropics/knowledge-work-plugins` (252 skills), `K-Dense` scientific skills (177 skills · 1,797 refs), `coreyhaines31/marketingskills` (53 CRO/SEO/copywriting skills) |
+
+See the complete verified pack inventory in [`android/patches/v1.0.3/skills-manifest.json`](./android/patches/v1.0.3/skills-manifest.json).
 
 ---
 
@@ -74,19 +78,18 @@ Antigravity is more than a dashboard shortcut. Pol opens an **on-device environm
 
 ## 🌳 Branching architecture
 
-Four paths begin at the same dashboard, but they do not all share the same network route:
-
 ```mermaid
 flowchart TD
-    App["📱 POL · Android Dashboard"]
-    App --> AG["🪐 ANTIGRAVITY"]
+    App["📱 POL 1.0.3 · Android Dashboard"]
+    App --> AG["🪐 ANTIGRAVITY + POL STUDIO"]
     App --> Web["🌐 IN-APP BROWSER"]
     App --> Off["🧠 OFFLINE CHAT"]
-    App --> Settings["⚙️ MANUAL SETTINGS"]
+    App --> Settings["⚙️ DUAL SPLIT-TUNNEL & API"]
 
-    AG --> Runtime["Local engine + interface"]
-    Runtime --> Google["Google service / account"]
-    Runtime --> Adapter["Custom API adapter · experimental"]
+    AG --> Runtime["Local engine + Liquid Obsidian UI"]
+    Runtime --> MCP["MCP RPC · 1,404 Skills · LiveStage · WebView QA"]
+    Runtime --> Retry["PolGoogleRetry + Google account"]
+    Runtime --> Adapter["Custom OpenAI-compatible API"]
     Settings --> Adapter
     Web --> Proxy["Local CONNECT proxy"]
     Adapter --> Proxy
@@ -104,55 +107,22 @@ flowchart TD
     classDef off fill:#142d29,stroke:#34d399,color:#fff;
     classDef cloud fill:#402515,stroke:#fb923c,color:#fff;
     class App root;
-    class AG,Runtime,Google,Adapter ag;
+    class AG,Runtime,MCP,Retry,Adapter ag;
     class Web,Settings,Proxy,WSS,Services net;
     class Off,Models,CPU,Stream off;
     class Worker cloud;
 ```
 
-<sub>This is a simplified map: not every native path or provider has been verified to use the tunnel. The Google path can vary with configuration. The custom adapter does not fall back to a direct connection when its bridge is unavailable.</sub>
-
-### 🔀 Branch map at a glance
-
-```text
-Pol
-├── 🪐 Antigravity
-│   ├── On-device engine and interface
-│   ├── Google account and available models
-│   └── Experimental custom API → local bridge → Cloudflare → service
-├── 🌐 In-app browser → local bridge → Cloudflare → destination
-├── 🧠 Offline chat → downloaded model → device CPU
-└── ⚙️ Manual settings → URL + model name + API key
-```
+> **Security & transparency notice:** As in `1.0.2`, the public APK contains an extractable bridge access credential; treat it as exposed and avoid sending confidential keys or private data through untrusted bridges. Custom API integration is experimental and varies by provider. Approve file and terminal permissions only when you trust the request.
 
 ---
 
 <a id="offline"></a>
 
-## 🧠 Offline AI
+## 🧠 Offline AI & In-App Browser
 
-After downloading a compatible model, text conversations can run without an internet connection:
-
-| Capability | 1.0.2 experience |
-| :--- | :--- |
-| 📦 **Models** | Separate downloads, horizontal cards and a delete option |
-| 💬 **Live response** | Incremental text instead of waiting for the entire reply |
-| ⚡ **Model retention** | The loaded model stays in memory between messages |
-| 📝 **Markdown** | Formatted text, lists and code |
-| 🖥️ **Execution** | Text inference on the device's ARM64 CPU |
-
-Models are not bundled in the APK. File size, memory use and speed vary by model and device. **Offline image/camera input and GPU acceleration are not included in this release.**
-
----
-
-## ⌨️ Gemini & online experience
-
-- Open Gemini and Muse in the app's internal browser.
-- Updated Gemini keyboard inset handling, confirmed by a user on a device.
-- Enter custom-service details manually instead of relying on automatic model discovery.
-- Configure an existing Cloudflare Worker bridge from the app.
-
-Access, account features, speed and regional restrictions depend on the service and network. **A specific outbound country or US IP is not guaranteed.**
+- **Offline text chat:** Separately downloaded GGUF models running on ARM64 CPU with incremental streaming, in-memory model retention, and Markdown rendering. *(Offline image/camera input and GPU acceleration are not included.)*
+- **Gemini & Muse browser:** Open Gemini and Muse inside the in-app browser with updated keyboard inset handling and configurable Cloudflare Worker routing. *(A specific outbound country or US IP is not guaranteed.)*
 
 ---
 
@@ -160,13 +130,11 @@ Access, account features, speed and regional restrictions depend on the service 
 
 ## 🚀 Quick start
 
-**1. Install** — Download and install the [1.0.2 APK](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.2/Pol-Cloudflare-Bridge-1.0.2.apk).
+**1. Install** — Download and install the [1.0.3 APK](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk). Upgrades cleanly over `1.0.2` (`versionCode 48`, same signing key).
 
-**2. Choose a path** — Open Antigravity from its card, or go to Offline AI and download a compatible model.
+**2. Open Antigravity Studio** — Tap the **Antigravity** card, sign in (or configure a custom API), then open the **Pol Studio** overlay to browse all **1,404 offline skills** or tap a **Vibe Studio** preset in `آثار من`.
 
-**3. Configure the bridge** — If you use your own Cloudflare Worker, enter its URL and bridge key in Settings. Worker files and setup are in [`worker/`](./worker/).
-
-**4. Configure a custom API** — In Antigravity settings, manually enter your service URL, model name and API key, then start a new conversation.
+**3. Configure your own bridge (optional)** — Deploy [`worker/`](./worker/) to your Cloudflare account and paste its URL + bridge key into Settings.
 
 <a id="download"></a>
 
@@ -174,18 +142,16 @@ Access, account features, speed and regional restrictions depend on the service 
 
 | Version | Size | Requirements | Get it |
 | :---: | :---: | :---: | :---: |
-| **1.0.2** | ~**168 MB** | Android 8+; offline: ARM64 and sufficient memory | [⬇️ Download APK](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.2/Pol-Cloudflare-Bridge-1.0.2.apk) |
-
-> Back up important data before installing. Android may reject an in-place update if the installed APK uses a different signing key; uninstalling can erase app data.
+| **1.0.3** (`vc 48`) | **~196.3 MB** (`205,824,807` B) | Android 8+ (API 26–35); offline chat: ARM64 + sufficient RAM | [⬇️ Download APK](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk) |
 
 <details>
-<summary><b>🔍 File details and source status</b></summary>
+<summary><b>🔍 File verification & source status</b></summary>
 
-- SHA-256: `989811fbe2600ada94eeb216f91d30696ddf6620f90da9c8456447d55a34ebd9`
-- Existing custom-model output cap is 8192 tokens, with a 4096 fallback if provider metadata is absent.
-- The Gemini keyboard was confirmed by a user on a device; not all devices and WebView versions have been tested.
-- The repository contains earlier sources and [selected patches](./android/patches/v1.0.1/); the **complete source and an independent reproducible APK build are not currently available**.
-- Bundled components and separately downloaded models may have their own license terms.
+- **SHA-256:** `b46506ea3617c2eed99d5792dfb19c3c30f56220787856846e8283ae742060ec`
+- **MD5:** `2d9b9bf5fd0a1f79fd6bb8136529d57b`
+- **APK Signing Certificate SHA-256 (v2 + v3):** `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda`
+- **Repository patches:** Selected v1.0.3 UI, Live Stage bridge, Paper-Morph, and the full 48-pack skills manifest are in [`android/patches/v1.0.3/`](./android/patches/v1.0.3/). A complete reproducible native APK build tree is not currently available in the repository.
+- Bundled open-source libraries, skills, and separately downloaded models remain subject to their respective upstream licenses.
 
 </details>
 
@@ -193,7 +159,7 @@ Access, account features, speed and regional restrictions depend on the service 
 
 <div align="center">
 
-### 🌌 One bridge. More ways to explore.
+### 🌌 One bridge. A full studio in your pocket.
 
 [📦 Releases](https://github.com/imgutss/pol-cloudflare-bridge/releases) · [📋 Changelog](./CHANGELOG.md) · [🔒 Security](./SECURITY.md) · [🤝 Contributing](./CONTRIBUTING.md)
 

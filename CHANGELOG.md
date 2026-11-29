@@ -1,16 +1,46 @@
 # Changelog
 
-## 1.0.2 — experimental custom API improvements
+All notable changes to **Pol Cloudflare Bridge** will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+---
+
+## [1.0.3] - 2026-11-29
+
+### 🚀 Added
+- **Pol Studio & Liquid Obsidian UI:** Redesigned Antigravity Studio overlay featuring Liquid Obsidian glassmorphism, pulsing Live stage indicator, responsive touch ergonomics, haptic feedback, and a bilingual Persian/English interface switcher.
+- **Vibe Studio Quick-Create Bento Grid (`آثار من`):** 6 one-tap visual creation presets (3D Isometric Anatomy Teardown, Editorial SVG Diagram, Kinetic Motion Canvas, Interactive Scroll-World, Apple-style UI Polish, and Persian Paper-Morph Explainer) plus persistent **My Creations** artifact management (re-open, inspect, export HTML, delete).
+- **1,404 Offline Skills Vault (`48` Packs · `49` Open-Source GitHub Repositories · `8,680` Reference Files):** Complete, unabridged `SKILL.md` guides and real reference kits bundled locally in `skills-bundle.zip` (`10,084` CRC-verified entries) — covering:
+  - **Visual, 3D, Motion & Frontend Engineering:** `taste-skill`, `impeccable` (24 UI audit/polish commands), `emilkowalski/skills`, `anatomy` (interactive isometric SVG + WebGL shader teardown incl. `kit/gl.mjs`), `diagram-design` (45+ editorial HTML+SVG diagrams), `scroll-world`, `podo/design-agent-skills`, `MiniMax-AI/skills`, `remotion-dev/skills`, `awesome-motion-design-agent-skills`, `manim-skill`, `mengto` (228 UI/Swift/Web skills), and `gamedev` (80 game dev & Three.js skills).
+  - **Agentic Engineering & Architecture:** `obra/superpowers` (brainstorming, TDD, systematic debugging, plan execution), `vercel-labs/agent-skills`, `Agent-Skills-for-Context-Engineering`, `pocock`, `addyosmani`, `bughunter` (85 security/APK/audit skills), and `huggingface`.
+  - **Science, Research, Marketing & Knowledge Work:** `anthropics/knowledge-work-plugins` (252 skills across research, finance, legal, sales, operations), `K-Dense` scientific skills (177 skills + 1,797 refs), and `coreyhaines31/marketingskills` (53 CRO, SEO, copywriting & growth skills).
+- **Live Interactive Artifacts & 11 Bundled Offline Libraries:** Run full interactive HTML/SVG/Canvas/WebGL/3D creations directly inside the chat or fullscreen Live Stage (`LiveStageServer`) with zero CDN requirements using local `/libs/*`: `three.bundle.js`, `rough.min.js`, `matter.min.js`, `echarts.min.js`, `mermaid.min.js`, `katex.min.js`, `katex.min.css`, `tone.min.js`, `pol-bridge.js`, `pol-papermorph.js`, and `pol-papermorph.css`.
+- **Live WebView QA (`PolArtifactVerifier` / `artifact_verify`):** Headless on-device WebView runtime check that automatically inspects generated artifacts for JS runtime errors, blank canvases, or broken layouts before presenting them.
+- **On-Device MCP Tools (`PolAgentRpcServer` & `PolAgentV10Tools`):** Local MCP tools (`skill_search`, `skill_load`, `skill_load_bundle`, `artifact_publish`, `artifact_verify`, `browser_open`, `browser_snapshot`, `browser_eval`) bootstrapped via `POL-AGENT-V12`.
+- **Zero-Dropout Network Resilience (`PolGoogleRetry`):** Bounded automatic retry with exponential backoff to survive transient upstream disconnects without losing long agent runs.
+- **Dual Split-Tunnel Routing:** Granular Direct vs Cloudflare Worker bridge routing across Antigravity, Custom API endpoints, and the in-app browser.
+
+### 🛡️ Fixed
+- **Missing Science Category Filter Pill:** Added the `🧬 علمی و آزمایشگاهی` (`science`) filter pill to the Skills Hub UI so all 177 scientific skills can be browsed directly by category.
+- **Artifact Resizer Listener Leak:** Fixed a `window` event-listener leak (`touchmove`, `touchend`, `mousemove`, `mouseup`) when dismissing Live Interactive Artifact cards in long chat sessions.
+- **Relative Artifact URL Cold-Start Race:** Guarded `hydrateArtifactLinks()` so relative `/stage/artifacts/...` links wait until `STATE.stageUrl` is initialized instead of resolving to broken paths.
+- **Consistent Release Versioning & Language Toggle State:** Aligned APK manifest (`versionCode 48`, `versionName 1.0.3`), `LiveStageServer` `/health`, `PolAgentRpcServer`, `PolAgentMcpBootstrap` (`POL-AGENT-V12`), `catalog.json`, and header badge to `1.0.3`, and synced the `#ps-lang-toggle` button text with the active language.
+
+### ℹ️ Notes
+- Signed with the same release certificate as `1.0.2` (SHA-256 `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda`, `versionCode 48`) for seamless in-place upgrades.
+- Public APK security notice from `1.0.2` continues to apply: treat any bundled bridge credential as extractable and avoid sending confidential API keys or sensitive data through untrusted bridges.
+- Selected `1.0.3` UI/bridge patch sources and the verified `skills-manifest.json` are included in [`android/patches/v1.0.3/`](./android/patches/v1.0.3/); a complete reproducible native source build is not yet published.
+
+---
+
+## [1.0.2] - 2026-11-22
 
 - Improve custom text-model tool-call and conversation translation; tested with mock servers and some user-reported real models.
 - Add a bounded Fable retry after the specific Relay reservation quota error; it can still fail or truncate output.
 - Add an experimental artifact blob/data download path (32 MiB limit); not validated on an Android device.
 - Public APK contains an extractable bridge credential; treat it as exposed. Image-only Qwen endpoints are not supported as a chat model. The APK internal version name remains 1.0.1, version code 38.
-
-All notable changes to **Pol Cloudflare Bridge** will be documented in this file.
-
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
 

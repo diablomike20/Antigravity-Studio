@@ -2,158 +2,182 @@
 
 <div align="center">
 
-<img src="./docs/assets/pol-community-cover.png" width="100%" alt="تصویر فضایی از Antigravity، متا، جمنای و کلودفلر" />
-
-# 🌌 Pol Cloudflare Bridge
-
-### استودیوی Antigravity، خزانه ۱٬۴۰۴ مهارت آفلاین، آرتیفکت زنده و پل کلودفلر — یکجا روی اندروید
-
-**یک داشبورد · استودیوی کامل ایجنت · خزانه مهارت آفلاین · انتخاب مسیر با تو**
-
-<br/>
-
-<a href="https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk"><img src="https://img.shields.io/badge/⬇_دانلود_APK-نسخهٔ_1.0.3-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="دانلود نسخه ۱.۰.۳" /></a>
-<a href="./README.md"><img src="https://img.shields.io/badge/English_README-Docs-06B6D4?style=for-the-badge" alt="English documentation" /></a>
-<a href="https://github.com/imgutss/pol-cloudflare-bridge/stargazers"><img src="https://img.shields.io/badge/⭐_ستاره-حمایت_از_پروژه-F59E0B?style=for-the-badge" alt="حمایت با ستاره" /></a>
+<img src="./docs/assets/pol-community-cover.png" width="100%" alt="پُل کلودفلر — Antigravity، جمنای، متا و کلودفلر" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Android-8%2B_(API_26–35)-3DDC84?style=flat-square&logo=android&logoColor=white" alt="اندروید ۸ به بالا" />
-<img src="https://img.shields.io/badge/مهارت_آفلاین-1,404_مهارت_%7C_48_پکیج-A78BFA?style=flat-square" alt="۱۴۰۴ مهارت آفلاین" />
-<img src="https://img.shields.io/badge/Live_Stage-11_کتابخانه_آفلاین-22D3EE?style=flat-square" alt="۱۱ کتابخانه آفلاین" />
-<img src="https://img.shields.io/badge/Bridge-Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+# 🌌 Pol Cloudflare Bridge
+
+**استودیوی کامل ایجنت، مرورگر زنده، خزانهٔ ۱٬۴۰۴ مهارت آفلاین و پل هوشمند کلودفلر — یکجا روی اندروید.**
 
 <br/>
 
-[🚀 شروع سریع](#quick-start) · [✨ امکانات جدید 1.0.3](#pol-studio) · [📚 ۱٬۴۰۴ مهارت آفلاین](#skills-vault) · [🌳 معماری](#architecture) · [🧠 هوش مصنوعی آفلاین](#offline) · [📦 دانلود](#download)
+<a href="https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk"><img src="https://img.shields.io/badge/⬇_دانلود_APK-نسخهٔ_1.0.3_(196_MB)-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="دانلود نسخه ۱.۰.۳" /></a>&nbsp;
+<a href="./README.md"><img src="https://img.shields.io/badge/English_README-Docs-06B6D4?style=for-the-badge" alt="English README" /></a>&nbsp;
+<a href="https://github.com/imgutss/pol-cloudflare-bridge/stargazers"><img src="https://img.shields.io/badge/★_ستاره-حمایت-F97316?style=for-the-badge" alt="حمایت با ستاره" /></a>
+
+<br/><br/>
+
+<sub><code>Android 8–15 (ARM64)</code> &nbsp;·&nbsp; <code>v1.0.3 (vc 48)</code> &nbsp;·&nbsp; <code>۱٬۴۰۴ مهارت آفلاین</code> &nbsp;·&nbsp; <code>۲۶ ابزار MCP</code> &nbsp;·&nbsp; <code>۸ ارائه‌دهنده API</code> &nbsp;·&nbsp; <code>تونل دوگانه هوشمند</code></sub>
+
+<br/>
+
+[امکانات](#capabilities) &nbsp;·&nbsp; [معماری شاخه‌ای](#architecture) &nbsp;·&nbsp; [خزانهٔ مهارت‌ها](#vault) &nbsp;·&nbsp; [شروع سریع](#start) &nbsp;·&nbsp; [دانلود](#download)
 
 </div>
 
----
+<br/>
 
-## ✨ پنج تجربه در یک داشبورد
+<img src="./docs/assets/pol-bento.svg" width="100%" alt="چهار ستون اصلی Pol 1.0.3: وب زنده و استودیو، ۱٬۴۰۴ مهارت آفلاین، ۸ API و ۲۶ ابزار MCP، تونل دوگانه و دیدبان‌ها" />
 
-| 🪐 استودیوی Antigravity | 🎨 Live Stage و Vibe Studio | 📚 ۱٬۴۰۴ مهارت آفلاین | 🧠 هوش مصنوعی آفلاین | ☁️ پل کلودفلر |
-| :---: | :---: | :---: | :---: | :---: |
-| موتور ایجنت روی گوشی + ابزارهای MCP | اجرای زنده HTML/3D/SVG + QA خودکار | ۴۸ پکیج · ۴۹ مخزن گیت‌هاب · ۸٬۶۸۰ فایل مرجع | گفت‌وگوی متنی GGUF روی CPU | تونل دوقلو + ورکر شخصی |
+<br/>
 
-> **پُل یک کلاینت مستقل است و محصول رسمی Google یا Cloudflare نیست.** دسترسی و امکانات سرویس‌ها به حساب، مدل، مجوزها و شرایط شبکهٔ تو بستگی دارد.
+<a id="capabilities"></a>
 
----
+## ✨ تمام امکانات اپلیکیشن — کامل و خلوت
 
-<a id="pol-studio"></a>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## ✨ استودیوی Pol — چه چیزهایی در نسخهٔ 1.0.3 اضافه شد؟
+### 🌐 مرورگر زنده داخل چت (Live Web Agent)
+ایجنت مستقیم **داخل خود چت مرورگر زنده باز می‌کند** — سایت‌ها را می‌بیند، کلیک و اسکرول می‌کند، Snapshot می‌گیرد و صفحه را زنده نشان می‌دهد (همراه با عبور ضدتحریم ۴۰۳/۴۰۴).
 
-نسخهٔ **`1.0.3`** (`versionCode 48`) یک جهش بزرگ نسبت به `1.0.2` است و Antigravity را به یک استودیوی کامل طراحی، مهندسی و ساخت محتوای تعاملی روی موبایل تبدیل می‌کند:
+</td>
+<td width="50%" valign="top">
 
-| قابلیت | توضیح |
-| :--- | :--- |
-| 🌐 **مرورگر زنده داخل چت (Live Web Agent)** | ایجنت مستقیم در چت مرورگر زنده باز می‌کند، سایت‌ها را می‌بیند، کلیک و اسکرول می‌کند و صفحه را به‌صورت زنده نشان می‌دهد (با عبور ضدتحریم ۴۰۳/۴۰۴). |
-| 🔌 **مرکز API و مدل‌های سفارشی (۸ ارائه‌دهنده)** | پشتیبانی بومی از **OpenAI**، **Anthropic Native (+ Prompt Cache)**، **Google Gemini API**، **OpenRouter**، **DeepSeek**، **Codex / Astara / Fable Relay**، **Ollama / vLLM / LM Studio** (لوکال/LAN) و **Custom Endpoint** — با چند پروفایل همزمان و انتخاب مسیر مستقیم یا کلودفلر برای هرکدام. |
-| 🧩 **سرورهای MCP (۲۶ ابزار بومی + Polyfork 3D)** | جستجوی زندهٔ وب، تحقیق ۳۰روزه، یوتیوب، Hugging Face، ساخت سه‌بعدی **Polyfork 3D**، مدیریت سرورهای MCP دلخواه، تست و لاگ زنده، دکتر تعمیر خودکار MCP و ویرایش `mcp_config.json`. |
-| 🎭 **استودیوی زنده، «آثار من» و Vibe Studio** | اجرای زندهٔ HTML، سه‌بعدی WebGL، بازی، کتاب تعاملی، دیاگرام، نمودار و صوت **داخل چت** یا **تمام‌صفحه** با **۱۱ کتابخانهٔ کاملاً آفلاین** (`Three.js`، `Rough.js`، `Matter.js`، `ECharts`، `Mermaid`، `KaTeX`، `Tone.js`، `Paper-Morph`) + ۶ کارت ساخت سریع Vibe Studio + آرشیو فایل‌های ساخته‌شده (PDF، پاورپوینت، سایت، کاروسل) + تست خودکار WebView (`artifact_verify`). |
-| 👁️ **دیدبان‌های خودکار (Watchers)** | پایش دوره‌ای صفحات وب (مثلاً چک کردن خودکار قیمت یک صفحه هر ۳۰ دقیقه و اطلاع‌رسانی در صورت تحقق شرط دلخواه). |
-| 🔀 **تونل دوگانه هوشمند + ضدقطعی (`PolGoogleRetry`)** | تفکیک خودکار مسیر (سایت‌های ایرانی مستقیم · جهانی و گوگل از پل کلودفلر) + تلاش مجدد خودکار برای قطع نشدن پاسخ‌های طولانی. |
-| 🖤 **رابط Liquid Obsidian OLED** | طراحی شیشه‌ای مدرن، ویبره لمسی نرم (Micro-Haptic)، چراغ تپندهٔ Live Stage و تغییر سریع زبان فارسی/انگلیسی. |
+### 🔌 مرکز API و مدل‌های سفارشی (۸ ارائه‌دهنده)
+پشتیبانی بومی و چندپروفایله از **OpenAI**، **Anthropic (+ Prompt Cache)**، **Gemini API**، **OpenRouter**، **DeepSeek**، **Codex / Astara / Fable Relay**، **Ollama / vLLM / LM Studio (شبکه داخلی)** و **Custom Endpoint** — با انتخاب مسیر مستقیم یا کلودفلر برای هرکدام.
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<a id="skills-vault"></a>
+### 🎭 استودیوی زنده، Vibe Studio و تست WebView
+اجرای زندهٔ **HTML، سه‌بعدی WebGL، بازی، کتاب تعاملی، دیاگرام، نمودار و صوت** داخل چت یا تمام‌صفحه با **۱۱ کتابخانهٔ کاملاً آفلاین** (`Three.js`، `Rough.js`، `Matter.js`، `ECharts`، `Mermaid`، `KaTeX`، `Tone.js`، `Paper-Morph`) + **۶ کارت ساخت سریع Vibe Studio** + گالری **آثار من** و آرشیو فایل‌ها (PDF، پاورپوینت، سایت) + **تست خودکار کیفیت (`artifact_verify`)**.
 
-## 📚 خزانهٔ ۱٬۴۰۴ مهارت آفلاین (`48` پکیج · `8,680` فایل مرجع)
+</td>
+<td width="50%" valign="top">
 
-تمام فایل‌های `SKILL.md` کامل و بدون خلاصه‌سازی به همراه فایل‌های مرجع و کیت‌های واقعی از **۴۹ مخزن متن‌باز برتر گیت‌هاب** داخل `skills-bundle.zip` (`10,084` فایل بررسی‌شده با CRC سالم) در خود APK گنجانده شده‌اند:
+### 🧩 سرورهای MCP (۲۶ ابزار بومی + Polyfork 3D)
+سرور MCP داخلی آماده (`POL-AGENT-V12`) شامل جستجوی زندهٔ وب، تحقیق ۳۰روزه، یوتیوب، Hugging Face و ساخت سه‌بعدی **Polyfork 3D** — همراه با افزودن سرورهای MCP دلخواه، لاگ زنده، **دکتر تعمیر خودکار MCP** و ویرایش مستقیم `mcp_config.json`.
 
-| حوزه | پکیج‌ها و مخازن شاخص |
-| :--- | :--- |
-| 🎨 **طراحی، موشن و فرانت‌اند** | `taste-skill`، `impeccable` (۲۴ دستور ممیزی و پولیش UI)، `emilkowalski/skills` (انیمیشن و فیزیک فنری به سبک اپل)، `podo/design-agent-skills` (۱۷۱ مهارت)، `mengto` (۲۲۸ مهارت)، `MiniMax-AI/skills` (۲۳ مهارت)، `remotion-dev/skills`، `awesome-motion-design-agent-skills`، `manim-skill` |
-| 🧊 **سه‌بعدی، کالبدشکافی و دیاگرام** | `wheresryan22/anatomy` (کالبدشکافی سه‌بعدی ایزومتریک SVG + شیدر WebGL شامل `kit/gl.mjs`)، `cathrynlavery/diagram-design` (بیش از ۴۵ الگوی دیاگرام تحریریه‌ای SVG)، `oso95/scroll-world`، `gamedev` (۸۰ مهارت بازی‌سازی و Three.js) |
-| ⚙️ **مهندسی ایجنت و امنیت** | `obra/superpowers` (طوفان فکری، TDD، دیباگ سیستماتیک و اجرای پلن)، `vercel-labs/agent-skills`، `Agent-Skills-for-Context-Engineering`، `pocock`، `addyosmani`، `bughunter` (۸۵ مهارت امنیت و آنالیز APK)، `huggingface` |
-| 🧬 **علمی، مارکتینگ و پژوهش** | `anthropics/knowledge-work-plugins` (۲۵۲ مهارت رسمی آنتروپیک در پژوهش، مالی، حقوقی، فروش و عملیات)، `K-Dense` علمی (۱۷۷ مهارت + ۱٬۷۹۷ فایل مرجع)، `coreyhaines31/marketingskills` (۵۳ مهارت سئو، کپی‌رایتینگ، CRO و رشد) |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-فهرست کامل و تأییدشدهٔ همهٔ ۴۸ پکیج در [`android/patches/v1.0.3/skills-manifest.json`](./android/patches/v1.0.3/skills-manifest.json) قرار دارد.
+### 🧠 خزانهٔ ۱٬۴۰۴ مهارت کاملاً آفلاین
+تمام فایل‌های کامل `SKILL.md` و **۸٬۶۸۰ فایل مرجع واقعی** (شیدر، کیت، قالب و پلی‌بوک) از **۴۹ مخزن برتر گیت‌هاب** در **۴۸ پکیج** — کاملاً محلی داخل APK با بارگذاری تنبل (بدون هدررفت توکن).
 
----
+</td>
+<td width="50%" valign="top">
+
+### 👁️ دیدبان‌های خودکار و ضدقطعی (`PolGoogleRetry`)
+ساخت **دیدبان‌های پس‌زمینه (Watchers)** برای چک کردن دوره‌ای صفحات وب (مثلاً بررسی قیمت هر ۳۰ دقیقه و اطلاع‌رسانی خودکار) + سیستم تلاش مجدد هوشمند برای جلوگیری از قطع شدن وسط پاسخ‌های طولانی.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔀 تونل دوگانه هوشمند (Dual Split-Tunnel)
+تفکیک خودکار مسیر بدون نیاز به قطع و وصل فیلترشکن: **سایت‌های ایرانی و LAN مستقیم** با کمترین تأخیر، و **سایت‌های جهانی، گوگل و APIها** از طریق پراکسی محلی و **تونل WSS کلودفلر**.
+
+</td>
+<td width="50%" valign="top">
+
+### 🖤 ظاهر Liquid Obsidian · چت آفلاین · مرورگر داخلی
+رابط شیشه‌ای OLED با ویبره لمسی نرم و تغییر سریع **فارسی / انگلیسی** — همراه با **هوش مصنوعی آفلاین GGUF روی CPU** (بدون اینترنت) و مرورگر اختصاصی **Google Gemini** (با اصلاح کیبورد) و **Meta Muse**.
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 <a id="architecture"></a>
 
 ## 🌳 معماری شاخه‌ای
 
-```mermaid
-flowchart TD
-    App["📱 POL 1.0.3 · Android Dashboard"]
-    App --> AG["🪐 ANTIGRAVITY + POL STUDIO"]
-    App --> Web["🌐 IN-APP BROWSER"]
-    App --> Off["🧠 OFFLINE CHAT"]
-    App --> Settings["⚙️ DUAL SPLIT-TUNNEL & API"]
+چهار مسیر مستقل از یک داشبورد واحد شروع می‌شوند — با تفکیک کامل استودیوی ایجنت، APIهای سفارشی، مرورگر داخلی و هوش مصنوعی ۱۰۰٪ آفلاین:
 
-    AG --> Runtime["Local engine + Liquid Obsidian UI"]
-    Runtime --> MCP["MCP RPC · 1,404 Skills · LiveStage · WebView QA"]
-    Runtime --> Retry["PolGoogleRetry + Google account"]
-    Runtime --> Adapter["Custom OpenAI-compatible API"]
-    Settings --> Adapter
-    Web --> Proxy["Local CONNECT proxy"]
-    Adapter --> Proxy
-    Proxy --> WSS["WSS tunnel"]
-    WSS --> Worker["☁️ Cloudflare Worker"]
-    Worker --> Services["Supported HTTPS destinations"]
+<br/>
 
-    Off --> Models["Downloaded GGUF model"]
-    Models --> CPU["ARM64 CPU inference"]
-    CPU --> Stream["Incremental text + Markdown"]
+<img src="./docs/assets/pol-architecture.svg" width="100%" alt="نمودار معماری شاخه‌ای Pol 1.0.3" />
 
-    classDef root fill:#18132f,stroke:#a78bfa,color:#fff,stroke-width:2px;
-    classDef ag fill:#251943,stroke:#c084fc,color:#fff;
-    classDef net fill:#102c38,stroke:#22d3ee,color:#fff;
-    classDef off fill:#142d29,stroke:#34d399,color:#fff;
-    classDef cloud fill:#402515,stroke:#fb923c,color:#fff;
-    class App root;
-    class AG,Runtime,MCP,Retry,Adapter ag;
-    class Web,Settings,Proxy,WSS,Services net;
-    class Off,Models,CPU,Stream off;
-    class Worker cloud;
+<details>
+<summary><b>🔀 نقشهٔ شاخه‌ها در یک نگاه و نکات مسیریابی</b></summary>
+
+```text
+Pol 1.0.3 · Android Dashboard
+├── 🪐 Antigravity + Pol Studio
+│   ├── 🌐 Live Web Browser Agent   → مشاهده زنده، کلیک، اسنپ‌شات، عبور ضد ۴۰۳/۴۰۴
+│   ├── 🎭 Live Stage & Vibe Studio → ۱۱ کتابخانه آفلاین، آثار من، آرشیو فایل، WebView QA
+│   ├── 🧠 1,404 Offline Skills     → ۴۸ پکیج · ۴۹ مخزن گیت‌هاب · ۸٬۶۸۰ فایل مرجع
+│   ├── 🧩 26 MCP Tools + Polyfork  → وب، یوتیوب، Hugging Face، Polyfork 3D، دکتر MCP
+│   └── 👁️ Auto Watchers & Retry    → پایش دوره‌ای صفحات وب + ضدقطعی PolGoogleRetry
+├── 🔌 Custom API Hub (۸ ارائه‌دهنده) → مسیر مستقیم یا پل کلودفلر (مجزا برای هر پروفایل)
+├── 🌐 مرورگر داخلی (Gemini / Muse) → پراکسی CONNECT محلی → WSS → Cloudflare Worker
+└── 🧠 هوش مصنوعی آفلاین (GGUF)     → مدل‌های دانلودشده → ARM64 CPU → خروجی زنده Markdown
 ```
 
-> **یادداشت امنیتی و شفافیت:** همانند نسخهٔ `1.0.2`، اعتبارنامهٔ پل موجود در APK عمومی قابل استخراج است؛ آن را افشاشده در نظر بگیر و از ارسال کلیدهای API حساس یا اطلاعات محرمانه از مسیرهای غیرشخصی خودداری کن. اتصال API سفارشی آزمایشی است و سازگاری آن به ارائه‌دهنده بستگی دارد. دسترسی فایل و ترمینال را فقط برای درخواست‌های مورد اعتماد تأیید کن.
+<sub>مسیریابی به تنظیمات و شرایط ارائه‌دهنده بستگی دارد؛ آی‌پی یا کشور خروجی ثابت تضمین نمی‌شود. چت آفلاین صرفاً متنی و روی CPU دستگاه است (ورودی دوربین و شتاب GPU آفلاین در این نسخه وجود ندارد).</sub>
 
----
+</details>
 
-<a id="offline"></a>
+<br/>
 
-## 🧠 هوش مصنوعی آفلاین و مرورگر داخلی
+<a id="vault"></a>
 
-- **گفت‌وگوی آفلاین متنی:** اجرای مدل‌های GGUF دانلودشده روی CPU معماری ARM64 با نمایش تدریجی متن، نگه‌داشت مدل در حافظه و رندر Markdown. *(ورودی تصویر/دوربین آفلاین و شتاب GPU در این نسخه وجود ندارند.)*
-- **مرورگر Gemini و Muse:** ورود مستقیم به Gemini و Muse با اصلاح فضای کیبورد و امکان استفاده از Cloudflare Worker شخصی. *(آی‌پی یا کشور خروجی ثابت تضمین نمی‌شود.)*
+## 📊 مقیاس خزانه و موتور داخلی
 
----
+<img src="./docs/assets/pol-vault-bar.svg" width="100%" alt="۱٬۴۰۴ مهارت آفلاین، ۸٬۶۸۰ فایل مرجع، ۴۸ پکیج، ۲۶ ابزار MCP، ۱۱ کتابخانه آفلاین و ۸ ارائه‌دهنده API" />
 
-<a id="quick-start"></a>
+<details>
+<summary><b>📚 مشاهدهٔ پکیج‌های شاخص در ۴۸ بستهٔ آفلاین</b></summary>
+
+| حوزه | پکیج‌ها و مخازن شاخص |
+| :--- | :--- |
+| **🎨 طراحی، UI و انیمیشن (`439`)** | `taste-skill`، `impeccable` (۲۴ دستور ممیزی و پولیش UI)، `emilkowalski/skills`، `mengto` (۲۲۸)، `podo/design-agent-skills` (۱۷۱)، `MiniMax-AI/skills`، `remotion-dev/skills`، `awesome-motion-design-agent-skills`، `manim-skill` |
+| **🧊 سه‌بعدی، کالبدشکافی و دیاگرام (`174`)** | `wheresryan22/anatomy` (ایزومتریک SVG + شیدر WebGL `kit/gl.mjs`)، `cathrynlavery/diagram-design` (۴۵+ دیاگرام تحریریه‌ای SVG)، `oso95/scroll-world`، `gamedev` (۸۰ مهارت Three.js و بازی) |
+| **⚙️ مهندسی و ایجنت (`168`)** | `obra/superpowers` (طوفان فکری، TDD، دیباگ سیستماتیک)، `vercel-labs/agent-skills`، `Agent-Skills-for-Context-Engineering`، `pocock`، `addyosmani`، `huggingface` |
+| **🧬 علمی و دانش (`467`)** | `anthropics/knowledge-work-plugins` (۲۵۲ مهارت رسمی آنتروپیک در پژوهش، مالی، حقوقی و فروش)، پکیج علمی `K-Dense` (۱۷۷ مهارت · ۱٬۷۹۷ مرجع) |
+| **🛡️ امنیت و رشد (`156`)** | `bughunter` (۸۵ مهارت امنیت و آنالیز APK)، `coreyhaines31/marketingskills` (۵۳ مهارت CRO، سئو و کپی‌رایتینگ) |
+
+فهرست کامل و تأییدشده: [`android/patches/v1.0.3/skills-manifest.json`](./android/patches/v1.0.3/skills-manifest.json)
+
+</details>
+
+<br/>
+
+<a id="start"></a>
 
 ## 🚀 شروع سریع
 
-**۱. نصب** — [APK نسخهٔ 1.0.3](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk) را دانلود و نصب کن. به دلیل یکسان بودن کلید امضا و `versionCode 48`، به‌صورت مستقیم روی نسخهٔ `1.0.2` آپدیت می‌شود.
+۱. **نصب** — فایل [`Pol-Cloudflare-Bridge-1.0.3.apk`](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk) را نصب کن. به دلیل یکسان بودن کلید امضا (`versionCode 48`)، مستقیم روی نسخهٔ `1.0.2` آپدیت می‌شود.
+۲. **ورود به استودیو** — کارت **Antigravity** را باز کن، وارد حساب گوگل شو (یا یکی از ۸ API سفارشی را اضافه کن) و از **Pol Studio** به وب زنده، ابزارهای MCP، ۱٬۴۰۴ مهارت و Vibe Studio دسترسی داشته باش.
+۳. **ورکر شخصی *(اختیاری)*** — پوشهٔ [`worker/`](./worker/) را روی اکانت کلودفلر خودت مستقر کن و آدرس و کلیدش را برای مسیر کاملاً خصوصی در تنظیمات وارد کن.
 
-**۲. ورود به استودیوی Antigravity** — کارت **Antigravity** را باز کن، وارد حساب گوگل (یا API سفارشی) شو و از دکمهٔ **Pol Studio** به همهٔ ۱٬۴۰۴ مهارت آفلاین و کارت‌های سریع **Vibe Studio** در تب `آثار من` دسترسی داشته باش.
-
-**۳. تنظیم پل شخصی (اختیاری)** — فایل‌های [`worker/`](./worker/) را روی اکانت کلودفلر خودت مستقر کن و آدرس و کلیدش را در تنظیمات وارد کن.
+<br/>
 
 <a id="download"></a>
 
-## 📦 دانلود و نصب
+## 📦 دانلود
 
-| نسخه | حجم | پیش‌نیاز | دریافت |
-| :---: | :---: | :---: | :---: |
-| **1.0.3** (`vc 48`) | حدود **۱۹۶.۳ مگابایت** (`205,824,807` بایت) | اندروید ۸+ (API 26–35)؛ چت آفلاین: ARM64 و رم کافی | [⬇️ دانلود APK](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk) |
+| نسخه | پکیج | حجم | پیش‌نیاز | دریافت |
+| :---: | :---: | :---: | :--- | :---: |
+| **`1.0.3`** (`vc 48`) | `app.pol.bridge` | **۱۹۶.۳ مگابایت** (`205,824,807` B) | اندروید ۸ تا ۱۵ (API 26–35) · ARM64 | [**⬇️ دانلود APK**](https://github.com/imgutss/pol-cloudflare-bridge/releases/download/1.0.3/Pol-Cloudflare-Bridge-1.0.3.apk) |
 
 <details>
-<summary><b>🔍 جزئیات تأیید فایل و وضعیت سورس</b></summary>
+<summary><b>🔒 تأیید اصالت (Checksums)، امنیت و وضعیت سورس</b></summary>
 
 - **SHA-256:** `b46506ea3617c2eed99d5792dfb19c3c30f56220787856846e8283ae742060ec`
 - **MD5:** `2d9b9bf5fd0a1f79fd6bb8136529d57b`
-- **امضای گواهی APK (v2 + v3) SHA-256:** `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda`
-- **پچ‌های مخزن:** اسکریپت‌های واقعی رابط `1.0.3`، پل Live Stage، موتور Paper-Morph و مانیفست کامل ۴۸ پکیج در [`android/patches/v1.0.3/`](./android/patches/v1.0.3/) قرار دارند؛ سورس کامل قابل بازتولید مستقل APK فعلاً در مخزن منتشر نشده است.
-- کتابخانه‌های متن‌باز، مهارت‌های همراه و مدل‌های جداگانه تحت مجوزهای اصلی خود باقی می‌مانند.
+- **گواهی امضای APK (v2 + v3) SHA-256:** `a3ea64725abcae0896a65018cff38eb6d42a4e4e6de2723939520d503f5faeda`
+- **یادداشت امنیتی:** پُل یک کلاینت مستقل است و محصول رسمی Google یا Cloudflare نیست. اعتبارنامهٔ پل پیش‌فرض در APK عمومی را قابل استخراج در نظر بگیر؛ کلیدهای حساس یا اطلاعات محرمانه را از پل‌های غیرشخصی عبور نده و برای استفادهٔ خصوصی، ورکر خودت را از [`worker/`](./worker/) راه‌اندازی کن.
+- **وضعیت سورس:** اسکریپت‌های منتخب رابط `1.0.3`، پل Live Stage، Paper-Morph و `skills-manifest.json` در [`android/patches/v1.0.3/`](./android/patches/v1.0.3/) منتشر شده‌اند؛ سورس کامل قابل بازتولید مستقل APK فعلاً در مخزن موجود نیست.
 
 </details>
 
@@ -161,11 +185,11 @@ flowchart TD
 
 <div align="center">
 
-### 🌌 یک پل. یک استودیوی کامل در جیب تو.
+**Pol Cloudflare Bridge** · یک پل، یک استودیوی کامل هوش مصنوعی در جیب تو.
 
-[📦 انتشارها](https://github.com/imgutss/pol-cloudflare-bridge/releases) · [📋 تاریخچه تغییرات](./CHANGELOG.md) · [🔒 امنیت](./SECURITY.md) · [🤝 مشارکت](./CONTRIBUTING.md)
+[انتشارها](https://github.com/imgutss/pol-cloudflare-bridge/releases) &nbsp;·&nbsp; [تاریخچه تغییرات](./CHANGELOG.md) &nbsp;·&nbsp; [پچ‌های `v1.0.3`](./android/patches/v1.0.3/) &nbsp;·&nbsp; [امنیت](./SECURITY.md) &nbsp;·&nbsp; [English](./README.md)
 
-**ساخته‌شده توسط [Guts · imgutss](https://github.com/imgutss)**
+<sub>ساخته‌شده توسط <a href="https://github.com/imgutss">Guts · imgutss</a></sub>
 
 </div>
 
